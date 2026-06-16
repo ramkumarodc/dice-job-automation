@@ -1,0 +1,13 @@
+app:
+  name: Dice job automation
+
+  dice:
+    search_url:""
+
+  browser:
+    headless: false
+
+  logging:
+    level: INFO
+    file: logs/app.log
+
